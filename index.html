@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="form">
+            <form action="#">
+                <h2 class="center">Customer Feedback</h2>
+                <div class="row ">
+                    <div class="col-6">
+                <label for="fname">Firstname</label>
+                <input type="text" id="fname" class="form-control ml-3" placeholder="Enter first name">
+                </div>
+                <div class="col-6">
+                <label for="lname">Lastname</label>
+                <input type="text" id="lname" class="form-control mr-3" placeholder="Enter last name">
+                </div>
+                </div>
+                <div class="row">
+                    <div class="col-6">
+                <label for="email">Email</label>
+                <input type="email" id="email" class="form-control ml-3" placeholder="Enter email">
+                </div>
+                <div class="col-6">
+                <label for="DOB">Date</label>
+                <input type="date" class="form-control mr-3" id="DOB">
+                </div>
+                </div>
+                 <h4 class="cent">Type Your Message Here...</h4>
+                <textarea placeholder="Write your message..." class="mess" required></textarea>
+                <br>
+                <div class="star-rating">
+                    <h2 class="cent">Leave a Review...</h2>
+                        <input type="radio" id="star5" value="5">
+                        <label for="star5">&#9733</label>
+
+                        <input type="radio" id="star4" value="4">
+                        <label for="star4">&#9733</label>
+
+                        <input type="radio" id="star3" value="3">
+                        <label for="star3">&#9733</label>
+
+                        <input type="radio" id="star2" value="2">
+                        <label for="star2">&#9733</label>
+
+                        <input type="radio" id="star1" value="1">
+                        <label for="star1">&#9733</label>
+                </div>
+
+                <textarea name="#" id="#" placeholder="Write your feedback..." class="pass" required></textarea>
+                <br>
+                <p>1. How satisfied where you with the service you received?</p>
+                <input type="radio" id="verysatisfied" name="satisfaction" value="Very Satisfied">
+                <label for="verysatisfied">Very Satisfied</label>
+                <input type="radio" id="satisfied" name="satisfaction" value="Satisfied">
+                <label for="satisfied">Satisfied</label>
+                <input type="radio" id="neutral" name="satisfaction" value="Neutral">
+                <label for="neutral">Neutral</label>
+                <input type="radio" id="unsatisfied" name="satisfaction" value="Unsatisfied">
+                <label for="unsatisfied">Unsatisfied</label>
+                <input type="radio" id="veryunsatisfied" name="satisfaction" value="Very Unsatisfied">
+                <label for="veryunsatisfied">Very Unsatisfied</label>
+                <br><br>
+                <p>2. How would you rate the professionalism of the customer service represented?</p>
+                <input type="radio"> Excellent
+                <input type="radio"> Good
+                <input type="radio"> Fair
+                <input type="radio"> Poor
+                <input type="radio"> Very Poor
+                <br><br>
+                <div class="button">
+                <button class="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
